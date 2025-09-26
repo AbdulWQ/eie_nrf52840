@@ -1,0 +1,8 @@
+git commit = makes a version
+git branch = makes a new branch for versions
+git checkout = makes a new pointer to set up a new branch. add -b <branch name>
+git pull = updates local repo based off online clone
+git push = updates online clone based off local repo
+git merge = merges 2 branches together 
+git rebase = idk
+git fetch = idk
